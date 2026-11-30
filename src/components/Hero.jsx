@@ -59,11 +59,11 @@ export default function Hero() {
 
               <div className="pl-3 border-l-2 border-[#2E3238] space-y-1 text-[11px] sm:text-xs">
                 <p>
-                  <span className="text-sky-300">"role"</span>: <span className="text-[#9CA3AF]">"Cloud Engineer"</span>,
+                  <span className="text-sky-300">"role"</span>: <span className="text-[#9CA3AF]">"IT Infrastructure &amp; Security"</span>,
                 </p>
                 <p>
                   <span className="text-sky-300">"specialization"</span>: [
-                  <span className="text-[#9CA3AF]">"Cloud Infrastructure"</span>, <span className="text-[#9CA3AF]">"Automation"</span>, <span className="text-[#9CA3AF]">"Security"</span>],
+                  <span className="text-[#9CA3AF]">"Network Security"</span>, <span className="text-[#9CA3AF]">"IT Infrastructure"</span>, <span className="text-[#9CA3AF]">"Cloud &amp; Automation"</span>],
                 </p>
                 <p>
                   <span className="text-sky-300">"education"</span>: <span className="text-[#9CA3AF]">"Muhammadiyah University of Jakarta"</span>,
@@ -72,7 +72,7 @@ export default function Hero() {
                   <span className="text-sky-300">"cohort"</span>: <span className="text-[#9CA3AF]">"Bangkit 2024 (Cloud)"</span>,
                 </p>
                 <p>
-                  <span className="text-sky-300">"credentials"</span>: <span className="text-emerald-300">"18 Verified Badges &amp; Certs"</span>
+                  <span className="text-sky-300">"credentials"</span>: <span className="text-emerald-300">"19 Verified Badges &amp; Certs"</span>
                 </p>
               </div>
 

@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Syahrul Al Habib',
-  tagline: 'Cloud Engineer specializing in Cloud Infrastructure, Automation & Security.',
-  description: 'Designing scalable cloud architectures, containerized deployments, and automated workflows on GCP and AWS.',
+  tagline: 'IT Infrastructure & Security — cloud, automation, and network defense.',
+  description: 'Administering Linux servers and network infrastructure, hardening access control, and deploying secure cloud systems on GCP and AWS.',
   email: 'syahrulalhabib@gmail.com',
   linkedin: 'https://www.linkedin.com/in/syahrulalhabib',
   github: 'https://github.com/Syahrulalhabib',
@@ -107,6 +107,22 @@ export const experiences = [
 
 export const skillCategories = [
   {
+    title: 'Infrastructure & Network Security',
+    icon: 'shield',
+    skills: [
+      'Linux Server Administration',
+      'Network Security Design',
+      'Account & Access Monitoring',
+      'Backup & Restore Configuration',
+      'Network Attack Mitigation',
+      'Cloudflare DNS & WAF',
+      'Role-Based Access Control (RBAC)',
+      'Vulnerability Assessment',
+      'Network Analysis (Wireshark)',
+      'Nmap Reconnaissance',
+    ],
+  },
+  {
     title: 'Cloud & Virtualization',
     icon: 'cloud',
     skills: [
@@ -117,21 +133,7 @@ export const skillCategories = [
       'Amazon Web Services (AWS)',
       'Docker & Containers',
       'Serverless Architecture',
-      'High Availability Systems',
-    ],
-  },
-  {
-    title: 'Infrastructure & Network Security',
-    icon: 'shield',
-    skills: [
-      'Linux Server Administration',
       'HAProxy Load Balancing',
-      'Cloudflare DNS & WAF',
-      'Role-Based Access Control (RBAC)',
-      'Network Analysis (Wireshark)',
-      'Nmap Reconnaissance',
-      'Vulnerability Assessment',
-      'Traffic Defense (DoS/MITM)',
     ],
   },
   {
@@ -164,6 +166,16 @@ export const skillCategories = [
 // Chronologically ordered from newest to oldest
 export const certifications = [
   // ── 2025 Credentials ──
+  {
+    id: 'bnsp-cna',
+    name: 'Certified Network Administrator (CNA)',
+    provider: 'BNSP — LSP Informatika',
+    year: 'Dec 2025',
+    category: 'cybersecurity',
+    type: 'certificate',
+    image: '/credentials/bnsp-cna.jpg',
+    link: 'https://bnsp.go.id',
+  },
   {
     id: 'coursera-cyber-prof',
     name: 'Google Cybersecurity Professional Certificate',

@@ -4,9 +4,9 @@ import { useReveal } from '../hooks/useReveal'
 import CredentialModal from './CredentialModal'
 
 const categories = [
-  { id: 'all', label: 'All', count: 18 },
+  { id: 'all', label: 'All', count: 19 },
   { id: 'gcp', label: 'Google Cloud', count: 2 },
-  { id: 'cybersecurity', label: 'Cybersecurity', count: 10 },
+  { id: 'cybersecurity', label: 'Cybersecurity', count: 11 },
   { id: 'dicoding', label: 'Dicoding', count: 6 },
 ]
 
@@ -131,7 +131,7 @@ export default function Certifications() {
             Recognized Credentials
           </h2>
           <p className="text-sm text-[#4b5563] dark:text-[#D1D5DB] mt-2">
-            18 professional certifications &amp; badges ordered from newest to oldest, verifiable on official issuers.
+            19 professional certifications &amp; badges ordered from newest to oldest, verifiable on official issuers.
           </p>
         </div>
 
