@@ -176,7 +176,6 @@ export const certifications = [
     image: '/credentials/bnsp-cna.jpg',
     pdf: '/credentials/bnsp-cna.pdf',
     portrait: true,
-    link: 'https://bnsp.go.id',
   },
   {
     id: 'coursera-cyber-prof',

@@ -88,18 +88,20 @@ function CredentialCard({ cert, index, onPreview }) {
           >
             Full Preview
           </button>
-          <a
-            href={cert.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 py-2 px-3 rounded-xl text-xs font-semibold border border-[#e5e7eb] dark:border-[#2E3238] text-[#4b5563] dark:text-[#D1D5DB] hover:text-[#111] dark:hover:text-white hover:border-[#aaa] dark:hover:border-[#4B5563] transition-colors cursor-pointer text-center flex items-center justify-center gap-1.5"
-          >
-            <span>Verify</span>
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <line x1="7" y1="17" x2="17" y2="7" />
-              <polyline points="7 7 17 7 17 17" />
-            </svg>
-          </a>
+          {cert.link && (
+            <a
+              href={cert.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 py-2 px-3 rounded-xl text-xs font-semibold border border-[#e5e7eb] dark:border-[#2E3238] text-[#4b5563] dark:text-[#D1D5DB] hover:text-[#111] dark:hover:text-white hover:border-[#aaa] dark:hover:border-[#4B5563] transition-colors cursor-pointer text-center flex items-center justify-center gap-1.5"
+            >
+              <span>Verify</span>
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+          )}
         </div>
       </div>
     </div>

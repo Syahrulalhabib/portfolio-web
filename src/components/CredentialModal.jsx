@@ -100,7 +100,7 @@ export default function CredentialModal({ credential, onClose }) {
               {credential.name}
             </h4>
             <p className="text-xs text-[#6b7280] dark:text-[#9CA3AF] mt-0.5">
-              Official verifiable credential issued by {credential.provider}
+              {credential.link ? 'Official verifiable credential' : 'Official credential'} issued by {credential.provider}
             </p>
           </div>
           <div className="flex items-center gap-2 shrink-0">
@@ -114,18 +114,20 @@ export default function CredentialModal({ credential, onClose }) {
                 <span>Download PDF</span>
               </a>
             )}
-            <a
-              href={credential.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#111] dark:bg-white text-white dark:text-[#0f0f0f] text-xs font-bold rounded-xl hover:opacity-90 transition-opacity shrink-0 cursor-pointer shadow-sm"
-            >
-              <span>Verify on Issuer</span>
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="7" y1="17" x2="17" y2="7" />
-                <polyline points="7 7 17 7 17 17" />
-              </svg>
-            </a>
+            {credential.link && (
+              <a
+                href={credential.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#111] dark:bg-white text-white dark:text-[#0f0f0f] text-xs font-bold rounded-xl hover:opacity-90 transition-opacity shrink-0 cursor-pointer shadow-sm"
+              >
+                <span>Verify on Issuer</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
+            )}
           </div>
         </div>
       </div>
