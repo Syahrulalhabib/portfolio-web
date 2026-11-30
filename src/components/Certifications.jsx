@@ -4,10 +4,11 @@ import { useReveal } from '../hooks/useReveal'
 import CredentialModal from './CredentialModal'
 
 const categories = [
-  { id: 'all', label: 'All', count: 19 },
-  { id: 'gcp', label: 'Google Cloud', count: 2 },
-  { id: 'cybersecurity', label: 'Cybersecurity', count: 11 },
-  { id: 'dicoding', label: 'Dicoding', count: 6 },
+  { id: 'all', label: 'All', count: certifications.length },
+  { id: 'cybersecurity', label: 'Cybersecurity', count: certifications.filter((c) => c.category === 'cybersecurity').length },
+  { id: 'programs', label: 'Experience & Programs', count: certifications.filter((c) => c.category === 'programs').length },
+  { id: 'gcp', label: 'Google Cloud', count: certifications.filter((c) => c.category === 'gcp').length },
+  { id: 'dicoding', label: 'Dicoding', count: certifications.filter((c) => c.category === 'dicoding').length },
 ]
 
 function CredentialCard({ cert, index, onPreview }) {
@@ -133,7 +134,7 @@ export default function Certifications() {
             Recognized Credentials
           </h2>
           <p className="text-sm text-[#4b5563] dark:text-[#D1D5DB] mt-2">
-            19 professional certifications &amp; badges ordered from newest to oldest, verifiable on official issuers.
+            {certifications.length} professional certifications, internship credentials &amp; badges ordered by relevance to infrastructure, security, and IT operations.
           </p>
         </div>
 

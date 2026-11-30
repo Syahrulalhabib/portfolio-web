@@ -1,4 +1,4 @@
-import { profile } from '../data/content'
+import { profile, certifications } from '../data/content'
 
 export default function Hero() {
   return (
@@ -72,7 +72,7 @@ export default function Hero() {
                   <span className="text-sky-300">"cohort"</span>: <span className="text-[#9CA3AF]">"Bangkit 2024 (Cloud)"</span>,
                 </p>
                 <p>
-                  <span className="text-sky-300">"credentials"</span>: <span className="text-emerald-300">"19 Verified Badges &amp; Certs"</span>
+                  <span className="text-sky-300">"credentials"</span>: <span className="text-emerald-300">"{certifications.length} Verified Badges &amp; Certs"</span>
                 </p>
               </div>
 
