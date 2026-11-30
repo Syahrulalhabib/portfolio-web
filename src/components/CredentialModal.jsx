@@ -16,6 +16,7 @@ export default function CredentialModal({ credential, onClose }) {
   }, [onClose])
 
   const isBadge = credential.type === 'badge'
+  const isPortrait = Boolean(credential.portrait)
 
   return (
     <div
@@ -63,13 +64,17 @@ export default function CredentialModal({ credential, onClose }) {
           {/* Main Certificate/Badge Frame */}
           <div
             className={`relative z-10 w-full flex items-center justify-center rounded-2xl overflow-hidden border border-[#e5e7eb] dark:border-[#2E3238] bg-white/95 dark:bg-[#16181D]/95 backdrop-blur-xl shadow-2xl p-3 ${
-              isBadge ? 'max-w-xs aspect-square p-8' : 'aspect-[16/11] max-w-3xl'
+              isBadge
+                ? 'max-w-xs aspect-square p-8'
+                : isPortrait
+                  ? 'max-w-sm aspect-[3/4]'
+                  : 'aspect-[16/11] max-w-3xl'
             }`}
           >
             <img
               src={credential.image}
               alt={credential.name}
-              className={`w-full h-full object-contain ${isBadge ? 'max-h-60' : 'max-h-[560px]'}`}
+              className={`w-full h-full object-contain ${isBadge ? 'max-h-60' : isPortrait ? 'max-h-[70vh]' : 'max-h-[560px]'}`}
               loading="lazy"
               onError={(e) => {
                 e.target.style.display = 'none'
@@ -98,18 +103,30 @@ export default function CredentialModal({ credential, onClose }) {
               Official verifiable credential issued by {credential.provider}
             </p>
           </div>
-          <a
-            href={credential.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#111] dark:bg-white text-white dark:text-[#0f0f0f] text-xs font-bold rounded-xl hover:opacity-90 transition-opacity shrink-0 cursor-pointer shadow-sm"
-          >
-            <span>Verify on Issuer</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <line x1="7" y1="17" x2="17" y2="7" />
-              <polyline points="7 7 17 7 17 17" />
-            </svg>
-          </a>
+          <div className="flex items-center gap-2 shrink-0">
+            {credential.pdf && (
+              <a
+                href={credential.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 border border-[#e5e7eb] dark:border-[#2E3238] text-[#4b5563] dark:text-[#D1D5DB] text-xs font-bold rounded-xl hover:border-[#999] dark:hover:border-[#9CA3AF] transition-colors cursor-pointer"
+              >
+                <span>Download PDF</span>
+              </a>
+            )}
+            <a
+              href={credential.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#111] dark:bg-white text-white dark:text-[#0f0f0f] text-xs font-bold rounded-xl hover:opacity-90 transition-opacity shrink-0 cursor-pointer shadow-sm"
+            >
+              <span>Verify on Issuer</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </div>

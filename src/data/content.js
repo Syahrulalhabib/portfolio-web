@@ -174,6 +174,8 @@ export const certifications = [
     category: 'cybersecurity',
     type: 'certificate',
     image: '/credentials/bnsp-cna.jpg',
+    pdf: '/credentials/bnsp-cna.pdf',
+    portrait: true,
     link: 'https://bnsp.go.id',
   },
   {
